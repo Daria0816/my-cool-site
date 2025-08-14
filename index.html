@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Color & Design Gallery</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="stripe stripe1">Color is a power</div>
+<div class="stripe stripe2">Shades of Design</div>
+<div class="stripe stripe3">Color Shapes Space</div>
+<div class="stripe stripe4">Geometry Speaks Volumes</div>
+<div class="stripe stripe5">Form Writes the Story</div>
+
+<div class="right-buttons">
+  <button onclick="alert('About section coming soon!')">About</button>
+  <button onclick="alert('Press section coming soon!')">Press</button>
+  <button onclick="alert('Awards section coming soon!')">Awards</button>
+</div>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const stripes = document.querySelectorAll('.stripe');
+    stripes.forEach((stripe, index) => {
+      const speed = 0.3 + index * 0.1;
+      stripe.style.transform = `translateY(${window.scrollY * speed}px)`;
+    });
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  background: #000;
+  color: #fff;
+}
+
+.stripe {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 50px;
+  padding-right: 200px;
+  font-size: 4em;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease-out;
+}
+
+.stripe1 { background-image: url('../images/stripe1.jpg'); }
+.stripe2 { background-image: url('../images/stripe2.jpg'); }
+.stripe3 { background-image: url('../images/stripe3.jpg'); }
+.stripe4 { background-image: url('../images/stripe4.jpg'); }
+.stripe5 { background-image: url('../images/stripe5.jpg'); }
+
+.right-buttons {
+  position: fixed;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 10;
+}
+
+.right-buttons button {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.right-buttons button:hover {
+  background: #000;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+@media (max-width: 768px) {
+  .stripe { font-size: 2.5em; padding-right: 20px; }
+  .right-buttons button { padding: 8px 16px; }
+}
